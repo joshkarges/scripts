@@ -33,7 +33,9 @@ const SCORES: number[][] = [
     150,
     131,
     137,
-    116
+    116,
+    133,
+    144
   ],  // Oh For Twelve
   [
     154,
@@ -45,7 +47,9 @@ const SCORES: number[][] = [
     146,
     174,
     135,
-    132
+    132,
+    145,
+    117
   ],  // Noah and the Abracadabrahams
   [
     141,
@@ -57,7 +61,9 @@ const SCORES: number[][] = [
     131,
     125,
     151,
-    143
+    143,
+    116,
+    139
   ],  // Bandit Heeler
   [
     125,
@@ -69,7 +75,9 @@ const SCORES: number[][] = [
     127,
     82,
     115,
-    78
+    78,
+    131,
+    121
   ], // GK Power
   [
     117,
@@ -81,7 +89,9 @@ const SCORES: number[][] = [
     84,
     140,
     144,
-    123
+    123,
+    125,
+    117
   ], // Female Empowerment
   [
     143,
@@ -93,7 +103,9 @@ const SCORES: number[][] = [
     139,
     114,
     86,
-    161
+    161,
+    124,
+    135
   ] // Bobby Boucher
 ];
 
